@@ -55,8 +55,26 @@ together, evaluating generalization to unseen looms.
 Scheme B gives the more realistic estimate for an engineer
 deploying the model on a loom not represented in training.
 Its lower score indicates some variation across loom groups.
+## 6. Required 80/20 Train-Test Experiment
 
-## 6. Important Features
+Features used: RMS, Peak, Crest Factor.
+
+- Training data: 80%
+- Testing data: 20%
+- Random Forest accuracy: 75.61%
+
+Confusion Matrix:
+
+| Actual | Normal | Bearing Wear | Belt Slip | Misalignment |
+|---|---:|---:|---:|---:|
+| Normal | 23 | 1 | 1 | 0 |
+| Bearing Wear | 6 | 0 | 0 | 0 |
+| Belt Slip | 2 | 0 | 2 | 0 |
+| Misalignment | 0 | 0 | 0 | 6 |
+
+The model mainly confused bearing wear with normal.
+
+## 7. Important Features
 
 The three most important features were:
 
@@ -68,7 +86,7 @@ Running speed helps identify belt slip, dominant frequency
 helps detect harmonic patterns associated with misalignment,
 and high-frequency energy can help identify bearing wear.
 
-## 7. Error Review
+## 8. Error Review
 
 Thirteen misclassified recordings and two low-confidence
 correct predictions were inspected.
@@ -83,20 +101,24 @@ Main observations:
 More representative recordings and improved transient and
 harmonic features may improve classification.
 
-## 8. Uninspected Predictions
+## 9. Uninspected Predictions
 
 The final model was trained on all 201 labelled recordings
 and generated predictions for six uninspected recordings.
 
 Results are saved in uninspected_predictions.csv.
 
-## 9. Limitation
+## 10. Limitation
 
 The dataset is synthetic and relatively small. These results
 cannot establish real-world industrial fault detection
 performance or machine safety.
 
-## 10. Project Files
+## 11. What i learned
+
+The Random Forest model achieved an accuracy of 75.61% on the 20% test dataset. It correctly classified most normal and misalignment recordings. However, it failed to identify all six bearing-wear recordings, predicting them as normal. It also confused some belt-slip recordings with normal recordings. This shows that RMS, peak, and crest factor alone are not sufficient to distinguish every fault condition. I would not trust this model for real factory use because missing a fault could affect machine safety. More real-world vibration data and additional frequency-domain features are needed to improve its reliability.
+
+## 12. Project Files
 
 - features.csv
 - cleaning_log.md
