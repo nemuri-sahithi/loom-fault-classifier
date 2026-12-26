@@ -1,0 +1,26 @@
+# Cleaning Log
+
+- lv_0225.wav: Ignored because it has no CSV row (Rule 1).
+- LV-0223: WAV file missing (Rule 2).
+- LV-0224: WAV file missing (Rule 2).
+- LV-0219: Duplicate of LV-0003 (Rule 3).
+- LV-0221: Duplicate of LV-0017 (Rule 3).
+- LV-0220: Duplicate of LV-0126 (Rule 3).
+- LV-0222: Duplicate of LV-0132 (Rule 3).
+- LV-0217: Duplicate of LV-0156 (Rule 3).
+- LV-0218: Duplicate of LV-0163 (Rule 3).
+- LV-0006: No condition label; reserved for prediction (Rule 4).
+- LV-0008: No condition label; reserved for prediction (Rule 4).
+- LV-0052: No condition label; reserved for prediction (Rule 4).
+- LV-0058: No condition label; reserved for prediction (Rule 4).
+- LV-0104: No condition label; reserved for prediction (Rule 4).
+- LV-0180: No condition label; reserved for prediction (Rule 4).
+- LV-0009: Disconnected sensor (STD=0.000343 g, Rule 5).
+- LV-0141: Disconnected sensor (STD=0.000346 g, Rule 5).
+- LV-0166: Disconnected sensor (STD=0.000346 g, Rule 5).
+- LV-0184: Disconnected sensor (STD=0.000346 g, Rule 5).
+- LV-0046: Sensor saturation (Rule 6).
+- LV-0076: Sensor saturation (Rule 6).
+- LV-0121: Sensor saturation (Rule 6).
+- LV-0136: Sensor saturation (Rule 6).
+- LV-0176: Sensor saturation (Rule 6).
