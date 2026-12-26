@@ -43,10 +43,10 @@ A majority-class Dummy Classifier was used as the baseline.
 
 ## 5. Evaluation Results
 
-| Evaluation | Baseline Macro-F1 | Random Forest Macro-F1 |
+| Evaluation | Baseline Macro-F1 (Mean ± Std) | Random Forest Macro-F1 (Mean ± Std) |
 |---|---:|---:|
-| Scheme A: Stratified 5-Fold | 0.191 | 0.964 |
-| Scheme B: Group 4-Fold | 0.222 | 0.910 |
+| Scheme A: Stratified 5-Fold | 0.191 ± 0.002 | 0.964 ± 0.023 |
+| Scheme B: Group 4-Fold | 0.222 ± 0.037 | 0.910 ± 0.058 |
 
 Scheme A randomly splits recordings while preserving class
 proportions. Scheme B keeps recordings from the same loom
